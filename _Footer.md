@@ -1,1 +1,1 @@
-This wiki was made with care by a member of BoninCreativeMedia.
+This wiki was made with care by CreativeMasterBonin.
